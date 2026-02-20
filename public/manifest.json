@@ -1,0 +1,17 @@
+{
+  "short_name": "퍼스널 컬러",
+  "name": "퍼스널 컬러 분석",
+  "description": "AI 기반 퍼스널 컬러 분석 앱",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#FAFAFA",
+  "background_color": "#FAFAFA",
+  "orientation": "portrait"
+}

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" href="%PUBLIC_URL%/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#FAFAFA" />
+    <meta name="description" content="AI-powered personal color analysis - discover your perfect color palette" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Color Analysis" />
+
+    <!-- Preconnect for faster MediaPipe loading -->
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+
+    <title>Personal Color Analysis</title>
+
+    <style>
+      body {
+        margin: 0;
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        background: #FAFAFA;
+      }
+
+      .loading-screen {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        background: linear-gradient(180deg, #FFFFFF 0%, #F5F5F5 100%);
+      }
+
+      .loading-logo {
+        width: 60px;
+        height: 60px;
+        background: linear-gradient(135deg, #FFE4E4 0%, #E4F0FF 50%, #E4FFE4 100%);
+        border-radius: 16px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 30px;
+        margin-bottom: 16px;
+        animation: pulse 1.5s ease-in-out infinite;
+      }
+
+      .loading-text {
+        font-size: 14px;
+        color: #666;
+      }
+
+      @keyframes pulse {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.05); }
+      }
+    </style>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+
+    <div id="root">
+      <div class="loading-screen">
+        <div class="loading-logo">🎨</div>
+        <p class="loading-text">Loading...</p>
+      </div>
+    </div>
+  </body>
+</html>
